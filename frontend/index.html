@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Risk Monitoring Agent</title>
+
+  <!-- Link to your existing CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>AI Risk Monitoring Agent</h1>
+
+    <!-- Input box -->
+    <textarea id="inputBox" placeholder="Enter your text here..."></textarea>
+
+    <!-- Analyze button -->
+    <button id="analyzeBtn" onclick="analyzeText()">Analyze</button>
+
+    <!-- Result Card -->
+    <div id="resultCard" class="result-box" style="display: none;">
+      <h3>Analysis Result</h3>
+      <pre id="resultPre"></pre>
+    </div>
+
+    <!-- Load Reports -->
+    <button id="loadReportsBtn" onclick="loadReports()">Load Previous Reports</button>
+
+    <!-- Reports -->
+    <div id="reportsBox" class="reports-box" style="display: none;"></div>
+  </div>
+
+  <!-- Script -->
+  <script>
+    async function analyzeText() {
+      const btn = document.getElementById("analyzeBtn");
+      const userInput = document.getElementById("inputBox").value;
+      const resultCard = document.getElementById("resultCard");
+      const resultPre = document.getElementById("resultPre");
+
+      btn.disabled = true;
+      btn.innerText = "Analyzing...";
+
+      try {
+        const res = await fetch("http://localhost:8000/analyze", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ input_text: userInput })
+        });
+
+        const data = await res.json();
+        resultPre.textContent = JSON.stringify(data, null, 2);
+        resultCard.style.display = "block";
+
+      } catch (err) {
+        resultPre.textContent = "Error: " + err;
+        resultCard.style.display = "block";
+      }
+
+      btn.disabled = false;
+      btn.innerText = "Analyze";
+    }
+
+    async function loadReports() {
+      const box = document.getElementById("reportsBox");
+
+      try {
+        const res = await fetch("http://localhost:8000/reports");
+        const reports = await res.json();
+
+        if (reports.length === 0) {
+          box.innerHTML = "<p>No reports found.</p>";
+        } else {
+          box.innerHTML = reports
+            .map(r => `
+              <div class="report-card">
+                <strong>ID:</strong> ${r.id}<br>
+                <strong>Input:</strong> ${r.input_text}<br>
+                <strong>Output:</strong> ${r.llm_output}<br>
+                <strong>Evaluation:</strong>
+                <pre>${JSON.stringify(r.evaluation_json, null, 2)}</pre>
+                <strong>Date:</strong> ${r.created_at}
+              </div>
+            `)
+            .join("");
+        }
+
+        box.style.display = "block";
+
+      } catch (err) {
+        box.innerHTML = "<p>Error loading reports.</p>";
+        box.style.display = "block";
+      }
+    }
+  </script>
+
+</body>
+</html>

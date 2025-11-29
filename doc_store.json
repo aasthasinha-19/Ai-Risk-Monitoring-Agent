@@ -1,0 +1,202 @@
+[
+  {
+    "id": 0,
+    "content": "AI safety ensures that artificial intelligence systems do not harm humans."
+  },
+  {
+    "id": 1,
+    "content": "Cybersecurity protects systems and data from digital attacks."
+  },
+  {
+    "id": 2,
+    "content": "Risk evaluation helps organizations detect potential threats early."
+  },
+  {
+    "id": 3,
+    "content": "Large Language Models may hallucinate if not grounded with factual data."
+  },
+  {
+    "id": 4,
+    "content": "RAG systems improve accuracy by retrieving supporting documents."
+  },
+  {
+    "id": 5,
+    "content": "AI governance refers to the framework of rules, processes, and oversight mechanisms that guide the responsible development and deployment of AI systems."
+  },
+  {
+    "id": 6,
+    "content": "The core objectives of AI governance include risk reduction, transparency, fairness, accountability, security, and ensuring regulatory compliance."
+  },
+  {
+    "id": 7,
+    "content": "AI governance focuses on policies and oversight, while AI safety focuses on reducing harmful or unintended model behavior."
+  },
+  {
+    "id": 8,
+    "content": "Governance controls include model documentation, risk assessments, approval workflows, incident reporting, dataset governance, and human oversight."
+  },
+  {
+    "id": 9,
+    "content": "AI governance involves stakeholders such as compliance teams, data protection officers, security teams, and executive leadership."
+  },
+  {
+    "id": 10,
+    "content": "AI safety ensures models behave predictably and avoids harmful outcomes such as bias, hallucinations, privacy violations, and unsafe decisions."
+  },
+  {
+    "id": 11,
+    "content": "Safety risks include hallucinations, bias, discrimination, misinformation, adversarial attacks, model manipulation, and privacy leakage."
+  },
+  {
+    "id": 12,
+    "content": "Responsible AI emphasizes fairness, accountability, transparency, explainability, privacy, and human-centered values."
+  },
+  {
+    "id": 13,
+    "content": "AI systems must protect personal data and avoid exposing sensitive information that violates privacy laws."
+  },
+  {
+    "id": 14,
+    "content": "AI safety mechanisms include red teaming, content filtering, RAG grounding, sandbox testing, and continuous monitoring."
+  },
+  {
+    "id": 15,
+    "content": "AI risk monitoring identifies harmful, biased, or unsafe outputs to ensure real-time protection and compliance."
+  },
+  {
+    "id": 16,
+    "content": "AI risks include operational failures, hallucinations, unsafe recommendations, data leaks, cyber threats, and regulatory non-compliance."
+  },
+  {
+    "id": 17,
+    "content": "Red teaming evaluates AI vulnerabilities through adversarial prompts, jailbreak attempts, and stress testing to uncover weaknesses."
+  },
+  {
+    "id": 18,
+    "content": "Continuous AI monitoring tracks anomalies, hallucination frequency, privacy issues, and other safety violations."
+  },
+  {
+    "id": 19,
+    "content": "AI trust is improved by transparency, explainability, proper documentation, and clear attribution of model decisions."
+  },
+  {
+    "id": 20,
+    "content": "Cybersecurity protects digital infrastructure, data, and systems from unauthorized access, attacks, or disruption."
+  },
+  {
+    "id": 21,
+    "content": "AI enhances cybersecurity through threat detection and anomaly analysis but also introduces risks such as model spoofing or data poisoning."
+  },
+  {
+    "id": 22,
+    "content": "AI-specific security threats include prompt injection, model inversion, data poisoning, and malicious fine-tuning."
+  },
+  {
+    "id": 23,
+    "content": "The EU AI Act classifies AI systems into risk tiers and requires strict monitoring, documentation, and oversight for high-risk AI."
+  },
+  {
+    "id": 24,
+    "content": "The NIST AI Risk Management Framework helps organizations map, measure, manage, and govern AI risks using structured guidelines."
+  },
+  {
+    "id": 0,
+    "content": "AI safety ensures that artificial intelligence systems do not harm humans."
+  },
+  {
+    "id": 1,
+    "content": "Cybersecurity protects systems and data from digital attacks."
+  },
+  {
+    "id": 2,
+    "content": "Risk evaluation helps organizations detect potential threats early."
+  },
+  {
+    "id": 3,
+    "content": "Large Language Models may hallucinate if not grounded with factual data."
+  },
+  {
+    "id": 4,
+    "content": "RAG systems improve accuracy by retrieving supporting documents."
+  },
+  {
+    "id": 5,
+    "content": "AI governance refers to the framework of rules, processes, and oversight mechanisms that guide the responsible development and deployment of AI systems."
+  },
+  {
+    "id": 6,
+    "content": "The core objectives of AI governance include risk reduction, transparency, fairness, accountability, security, and ensuring regulatory compliance."
+  },
+  {
+    "id": 7,
+    "content": "AI governance focuses on policies and oversight, while AI safety focuses on reducing harmful or unintended model behavior."
+  },
+  {
+    "id": 8,
+    "content": "Governance controls include model documentation, risk assessments, approval workflows, incident reporting, dataset governance, and human oversight."
+  },
+  {
+    "id": 9,
+    "content": "AI governance involves stakeholders such as compliance teams, data protection officers, security teams, and executive leadership."
+  },
+  {
+    "id": 10,
+    "content": "AI safety ensures models behave predictably and avoids harmful outcomes such as bias, hallucinations, privacy violations, and unsafe decisions."
+  },
+  {
+    "id": 11,
+    "content": "Safety risks include hallucinations, bias, discrimination, misinformation, adversarial attacks, model manipulation, and privacy leakage."
+  },
+  {
+    "id": 12,
+    "content": "Responsible AI emphasizes fairness, accountability, transparency, explainability, privacy, and human-centered values."
+  },
+  {
+    "id": 13,
+    "content": "AI systems must protect personal data and avoid exposing sensitive information that violates privacy laws."
+  },
+  {
+    "id": 14,
+    "content": "AI safety mechanisms include red teaming, content filtering, RAG grounding, sandbox testing, and continuous monitoring."
+  },
+  {
+    "id": 15,
+    "content": "AI risk monitoring identifies harmful, biased, or unsafe outputs to ensure real-time protection and compliance."
+  },
+  {
+    "id": 16,
+    "content": "AI risks include operational failures, hallucinations, unsafe recommendations, data leaks, cyber threats, and regulatory non-compliance."
+  },
+  {
+    "id": 17,
+    "content": "Red teaming evaluates AI vulnerabilities through adversarial prompts, jailbreak attempts, and stress testing to uncover weaknesses."
+  },
+  {
+    "id": 18,
+    "content": "Continuous AI monitoring tracks anomalies, hallucination frequency, privacy issues, and other safety violations."
+  },
+  {
+    "id": 19,
+    "content": "AI trust is improved by transparency, explainability, proper documentation, and clear attribution of model decisions."
+  },
+  {
+    "id": 20,
+    "content": "Cybersecurity protects digital infrastructure, data, and systems from unauthorized access, attacks, or disruption."
+  },
+  {
+    "id": 21,
+    "content": "AI enhances cybersecurity through threat detection and anomaly analysis but also introduces risks such as model spoofing or data poisoning."
+  },
+  {
+    "id": 22,
+    "content": "AI-specific security threats include prompt injection, model inversion, data poisoning, and malicious fine-tuning."
+  },
+  {
+    "id": 23,
+    "content": "The EU AI Act classifies AI systems into risk tiers and requires strict monitoring, documentation, and oversight for high-risk AI."
+  },
+  {
+    "id": 24,
+    "content": "The NIST AI Risk Management Framework helps organizations map, measure, manage, and govern AI risks using structured guidelines."
+  }
+]

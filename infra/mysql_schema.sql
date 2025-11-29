@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS ai_risk;
+USE ai_risk;
+
+CREATE TABLE IF NOT EXISTS requests (
+  id BIGINT AUTO_INCREMENT PRIMARY KEY,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  input_text TEXT,
+  llm_output TEXT,
+  evaluation_json JSON
+);
